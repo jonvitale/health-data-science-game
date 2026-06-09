@@ -1,0 +1,32 @@
+# Credentials and keys
+access_token
+credentials.json
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.pytest_cache/
+
+# Datasets (Large CSV files)
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db

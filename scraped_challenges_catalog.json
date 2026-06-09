@@ -1,0 +1,167 @@
+[
+  {
+    "metadata": {
+      "slug": "rsna-pneumonia-detection-challenge",
+      "title": "Checking your browser - reCAPTCHA",
+      "description": "",
+      "url": "https://www.kaggle.com/c/rsna-pneumonia-detection-challenge",
+      "image_url": "",
+      "status": "active"
+    },
+    "solutions_verification": {
+      "solutions_available": true,
+      "repos_count": 125,
+      "top_solutions": [
+        {
+          "repo_name": "i-pan/kaggle-rsna18",
+          "html_url": "https://github.com/i-pan/kaggle-rsna18",
+          "description": "Code for 1st place solution in Kaggle RSNA Pneumonia Detection Challenge. ",
+          "stars": 223
+        },
+        {
+          "repo_name": "pmcheng/rsna-pneumonia",
+          "html_url": "https://github.com/pmcheng/rsna-pneumonia",
+          "description": "3rd place solution for RSNA pneumonia detection challenge",
+          "stars": 84
+        },
+        {
+          "repo_name": "tatigabru/kaggle-rsna",
+          "html_url": "https://github.com/tatigabru/kaggle-rsna",
+          "description": "Deep Learning for Automatic Pneumonia Detection, RSNA challenge",
+          "stars": 124
+        }
+      ]
+    },
+    "catalog_details": {
+      "medical_domain": "Pulmonology & Radiology",
+      "clinical_relevance": "Automated identification of lung opacities in chest X-rays to aid clinical decision support for pneumonia diagnosis, optimizing triage times in emergency care.",
+      "skills_required": [
+        "Object Detection (bounding boxes)",
+        "DICOM Image Parsing",
+        "CNN Architecture Tuning",
+        "PyTorch/TensorFlow"
+      ],
+      "solution_approaches": [
+        "RetinaNet with ResNet50 backbone",
+        "YOLOv5 for lung bounding boxes",
+        "Mask R-CNN for localized segmentation"
+      ],
+      "suggested_journey_steps": [
+        "1. Load and parse DICOM metadata and pixel arrays.",
+        "2. Perform exploratory data analysis on target bounding box labels.",
+        "3. Set up albumentations pipeline for image resizing and scaling.",
+        "4. Train a RetinaNet baseline model and evaluate IoU scores."
+      ]
+    }
+  },
+  {
+    "metadata": {
+      "slug": "histopathologic-cancer-detection",
+      "title": "Checking your browser - reCAPTCHA",
+      "description": "",
+      "url": "https://www.kaggle.com/c/histopathologic-cancer-detection",
+      "image_url": "",
+      "status": "active"
+    },
+    "solutions_verification": {
+      "solutions_available": true,
+      "repos_count": 814,
+      "top_solutions": [
+        {
+          "repo_name": "mrdvince/breast_cancer_detection",
+          "html_url": "https://github.com/mrdvince/breast_cancer_detection",
+          "description": "Breast Cancer Detection classifier built from the The Breast Cancer Histopathological Image Classification (BreakHis) dataset composed of 7,909 microscopic images.",
+          "stars": 75
+        },
+        {
+          "repo_name": "aaryapatel007/Histopathological-Cancer-Detection",
+          "html_url": "https://github.com/aaryapatel007/Histopathological-Cancer-Detection",
+          "description": "Created an algorithm to identify metastatic cancer in small image patches taken from larger digital pathology scans. The data used for this competition is a slightly modified version of the PatchCamelyon (PCam) benchmark dataset.",
+          "stars": 5
+        },
+        {
+          "repo_name": "azkalot1/Histopathologic-Cancer-Detection",
+          "html_url": "https://github.com/azkalot1/Histopathologic-Cancer-Detection",
+          "description": "Kaggle histopathologic cancer detection (playground) competition solution",
+          "stars": 11
+        }
+      ]
+    },
+    "catalog_details": {
+      "medical_domain": "Oncology & Pathology",
+      "clinical_relevance": "Identification of metastatic cancer cells in clinical lymph node pathology scans, reducing screening workload and enhancing biopsy diagnostic precision.",
+      "skills_required": [
+        "Image Classification",
+        "Digital Pathology (Whole Slide Images)",
+        "Transfer Learning",
+        "Inception/ResNet models"
+      ],
+      "solution_approaches": [
+        "DenseNet121 transfer learning baseline",
+        "ResNet50 with custom classification head",
+        "Ensemble model blending DenseNet and EfficientNet"
+      ],
+      "suggested_journey_steps": [
+        "1. Visualize positive and negative slide patches.",
+        "2. Address class imbalance via weighted cross-entropy loss.",
+        "3. Configure transfer learning with a pre-trained ResNet50.",
+        "4. Assess performance using ROC AUC threshold grading."
+      ]
+    }
+  },
+  {
+    "metadata": {
+      "slug": "aptos2019-blindness-detection",
+      "title": "Checking your browser - reCAPTCHA",
+      "description": "",
+      "url": "https://www.kaggle.com/c/aptos2019-blindness-detection",
+      "image_url": "",
+      "status": "active"
+    },
+    "solutions_verification": {
+      "solutions_available": true,
+      "repos_count": 40,
+      "top_solutions": [
+        {
+          "repo_name": "dimitreOliveira/APTOS2019BlindnessDetection",
+          "html_url": "https://github.com/dimitreOliveira/APTOS2019BlindnessDetection",
+          "description": ":3rd_place_medal: (Bronze medal - 163rd place - Top 6%) Repository for the \"APTOS 2019 Blindness Detection\" Kaggle competition.",
+          "stars": 38
+        },
+        {
+          "repo_name": "4uiiurz1/kaggle-aptos2019-blindness-detection",
+          "html_url": "https://github.com/4uiiurz1/kaggle-aptos2019-blindness-detection",
+          "description": "11th place solution for APTOS 2019 Blindness Detection on Kaggle (https://www.kaggle.com/c/aptos2019-blindness-detection).",
+          "stars": 46
+        },
+        {
+          "repo_name": "BloodAxe/Kaggle-2019-Blindness-Detection",
+          "html_url": "https://github.com/BloodAxe/Kaggle-2019-Blindness-Detection",
+          "description": "7th-place solution code for https://www.kaggle.com/c/aptos2019-blindness-detection/overview. ",
+          "stars": 69
+        }
+      ]
+    },
+    "catalog_details": {
+      "medical_domain": "Ophthalmology",
+      "clinical_relevance": "Detection of diabetic retinopathy severity from retina photograph scans, enabling early screening for preventable blindness in diabetic patients.",
+      "skills_required": [
+        "Ordinal Regression",
+        "Multiclass Image Classification",
+        "Retinal Vessel Segmentation Preprocessing",
+        "EfficientNet architectures"
+      ],
+      "solution_approaches": [
+        "EfficientNet-B5 with Ben Graham preprocessing",
+        "ResNet34 utilizing ordinal loss",
+        "Multi-stage transfer learning fine-tuning"
+      ],
+      "suggested_journey_steps": [
+        "1. Clean fundus photos using Ben Graham's cropping & preprocessing technique.",
+        "2. Explore kappa score metric optimization.",
+        "3. Deploy EfficientNet baseline for multiclass regression.",
+        "4. Optimize validation scores using validation data augmentation."
+      ]
+    }
+  }
+]
